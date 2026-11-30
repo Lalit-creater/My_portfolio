@@ -42,4 +42,4 @@ The website is fully responsive and provides a clean, modern interface for visit
 
 ---
 
-⭐ If you like this project, consider giving it a star! 
+⭐ If you like this project, consider giving it a star! thanks
